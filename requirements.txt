@@ -1,0 +1,15 @@
+flask
+flask-cors
+chromadb
+python-dotenv
+python-docx
+openpyxl
+pandas
+Pillow
+requests
+bcrypt
+PyJWT
+werkzeug
+python-pptx
+pymupdf
+gunicorn
